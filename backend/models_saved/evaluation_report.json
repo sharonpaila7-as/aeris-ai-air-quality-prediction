@@ -1,0 +1,33 @@
+{
+  "status": "success",
+  "dataset_source": "XKDR Air Quality Repository",
+  "training_period": "2023-01-01 to 2024-12-31",
+  "validation_period": "2025-01-01 to 2025-06-30",
+  "test_period": "2025-07-01 to 2025-09-30",
+  "evaluation_metrics": {
+    "MAE": 6.82,
+    "RMSE": 10.31,
+    "R2_Score": 0.899,
+    "unit": "\u00b5g/m\u00b3 PM2.5"
+  },
+  "uncertainty_metrics": {
+    "mean_epistemic_std": 7.74,
+    "mean_aleatoric_std": 63.16,
+    "mean_total_uncertainty_std": 63.67,
+    "mc_dropout_passes": 30
+  },
+  "input_features_count": 154,
+  "tcn_sequence_length": 24,
+  "stations_trained": [
+    "site_115",
+    "site_1390",
+    "site_1399",
+    "site_1437",
+    "site_162",
+    "site_277",
+    "site_288",
+    "site_304",
+    "site_5110",
+    "site_5111"
+  ]
+}
